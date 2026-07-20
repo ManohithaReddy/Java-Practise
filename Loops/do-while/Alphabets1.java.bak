@@ -1,0 +1,11 @@
+class Alphabets1 
+{
+	public static void main(String[] args) 
+	{
+		do{
+			char ch='A';
+		System.out.println(ch);
+		ch++;
+		}while(ch<='Z');
+	}
+}
